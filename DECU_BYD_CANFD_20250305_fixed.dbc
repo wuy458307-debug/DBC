@@ -1,0 +1,247 @@
+VERSION ""
+
+
+NS_ : 
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: VCU DECU
+VAL_TABLE_ ViSig_DDCMWedgePlatePos 65535 "Invalid Value" 3000 "Initial Value" ;
+VAL_TABLE_ Actualouttorque 0 "Initial Value" ;
+
+
+BO_ 3221225472 VECTOR__INDEPENDENT_SIG_MSG: 1 Vector__XXX
+ SG_ CANFD : 0|8@1- (1,0) [0|0] "" Vector__XXX
+
+BO_ 592 Mot_spd_tq: 8 VCU
+ SG_ Actualouttorque : 16|16@1- (0.1,0) [-3276.8|3276.7] "Nm"  DECU
+ SG_ RearMotorspeed : 0|16@1- (1,0) [-32768|32767] "rpm"  DECU
+ SG_ RearMotorspeedvalidflg : 51|1@1+ (1,0) [0|1] "NA"  DECU
+
+BO_ 1178 OTA_mod_enter_req: 8 VCU
+ SG_ Checksum : 56|8@1+ (1,0) [0|255] "NA"  DECU
+ SG_ OTAmodeenterrequest : 4|8@1+ (1,0) [0|1] "NA"  DECU
+
+BO_ 293 Rnk: 8 VCU
+ SG_ Gear_statue : 52|4@1+ (1,0) [0|15] "NA"  DECU
+
+BO_ 1680 CCPCroDDCM: 8 VCU
+ SG_ CCPCroDDCM : 0|64@1+ (1,0) [0|0] ""  DECU
+
+BO_ 1683 CCPDtoDDCM: 8 DECU
+ SG_ CCPDtoDDCM : 0|64@1+ (1,0) [0|0] ""  VCU
+
+BO_ 2015 FunctionalReq_DDCM: 8 VCU
+ SG_ FunctionalReq_DDCM : 0|64@1+ (1,0) [0|0] ""  DECU
+
+BO_ 239 DDCM_PR_AWD_1: 8 DECU
+ SG_ VID : 32|2@1+ (1,0) [0|3] "NA"  VCU
+ SG_ Checksum : 0|8@1+ (1,0) [0|255] "NA"  VCU
+ SG_ Rolling_Counter : 20|4@1+ (1,0) [0|15] "NA"  VCU
+ SG_ DDCMSolenoidSupplyCurrent : 24|8@1+ (0.1,0) [0|255] "A"  VCU
+ SG_ DDCMWedgePlatePos : 48|16@1- (0.2,-600) [-600|1200] "Degrees"  VCU
+ SG_ DDCMOperationalState : 8|8@1+ (1,0) [0|255] "NA"  VCU
+ SG_ DDCMSupplyVoltage : 40|8@1+ (0.1,0) [0|255] "Volts"  VCU
+
+BO_ 1502 PhysicalResp_DDCM: 8 DECU
+ SG_ PhysicalResp_DDCM : 0|64@1+ (1,0) [0|0] ""  VCU
+
+BO_ 1494 PhysicalReq_DDCM: 9 VCU
+ SG_ Checksum : 64|8@1+ (1,0) [0|255] "NA" Vector__XXX
+ SG_ PhysicalReq_DDCM : 0|64@1+ (1,0) [0|0] ""  DECU
+
+BO_ 247 DDCM_PR_AWD_2: 8 DECU
+ SG_ DDCM_ErrorOTA_mod_enter : 15|1@1+ (1,0) [0|1] ""  VCU
+ SG_ DDCM_ErrorMot_spd_tq : 14|1@1+ (1,0) [0|1] ""  VCU
+ SG_ DDCM_ErrorRnk : 13|1@1+ (1,0) [0|1] ""  VCU
+ SG_ DDCM_ErrorSolenoid_Uni_poweron : 29|1@1+ (1,0) [0|1] ""  VCU
+ SG_ DDCM_ErrorSolenoidKeepCurrent_UC : 31|1@1+ (1,0) [0|1] ""  VCU
+ SG_ Checksum : 56|8@1+ (1,0) [0|255] "NA"  VCU
+ SG_ Rolling_Counter : 20|4@1+ (1,0) [0|15] "NA"  VCU
+ SG_ DDCM_ErrorOverVoltage : 34|1@1+ (1,0) [0|1] ""  VCU
+ SG_ DDCM_ErrorUnderVoltage : 33|1@1+ (1,0) [0|1] ""  VCU
+ SG_ DDCM_ErrorPositionSensor : 32|1@1+ (1,0) [0|1] ""  VCU
+ SG_ DDCMConnectState : 16|4@1+ (1,0) [0|15] "NA"  VCU
+ SG_ DDCM_ErrorUnitentionalDisconnect : 25|1@1+ (1,0) [0|1] ""  VCU
+ SG_ DDCM_ErrorUnintentionalConnect : 24|1@1+ (1,0) [0|1] ""  VCU
+ SG_ DDCM_ErrorSolenoidKeepCurrent_OC : 30|1@1+ (1,0) [0|1] ""  VCU
+ SG_ DDCM_ErrorSolenoidpoweron : 28|1@1+ (1,0) [0|1] ""  VCU
+ SG_ DDCM_ErrorFailedConnect : 27|1@1+ (1,0) [0|1] ""  VCU
+ SG_ DDCM_ErrorFailedDisconnect : 26|1@1+ (1,0) [0|1] ""  VCU
+
+BO_ 232 TCCM_PR_AWD_1: 8 VCU
+ SG_ DDCMDiffOmega : 28|12@1+ (2,-4093) [-4093|4093] "RPM"  DECU
+ SG_ Checksum : 56|8@1+ (1,0) [0|255] "NA"  DECU
+ SG_ Rolling_Counter : 20|4@1+ (1,0) [0|15] "NA"  DECU
+ SG_ DDCMStateRequest : 16|3@1+ (1,0) [0|7] "NA"  DECU
+ SG_ DDCMConnectRequest : 0|8@1+ (1,0) [0|255] "NA"  DECU
+
+
+
+EV_ EnvKlemme30: 0 [0|1] "" 1 1 DUMMY_NODE_VECTOR0 Vector__XXX;
+
+EV_ EnvKlemme15: 0 [0|1] "" 0 2 DUMMY_NODE_VECTOR0 Vector__XXX;
+
+CM_ BO_ 3221225472 "This is a message for not used signals, created by Vector CANdb++ DBC OLE DB Provider.";
+CM_ SG_ 232 DDCMStateRequest "ϵ-VCU1 Run (TX)ѿ-->ԶɳʼT<=150ms--> SOWCRun״̬ȻһֱRun״̬SOWCش1 Run (Tx)
+
+
+SOWCµɷ7 Shutdown readyTx)--->VCU֡Ļѿ - --> VCU 1 Run(Rx) --> SOWC  1 Run(Tx) VCU
+";
+CM_ SG_ 232 DDCMConnectRequest "1) λVCUĺ
+(Schaeffler +ɿصжϿͽ״̬
+1/2/3 Connected-- ѿ
+4 Disconnect-- ѿϿ
+0 No request-- ѿṹһ״̬
+2) 5޸ָѿ5Ӧ";
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","reserved","reserved","reserved","reserved","reserved","reserved","reserved","reserved","reserved","reserved","reserved","reserved","StandardCAN_FD","ExtendedCAN_FD";
+BA_DEF_ BU_  "NodeLayerModules" STRING ;
+BA_DEF_ BO_  "GenMsgStartDelayTime" INT 0 65535;
+BA_DEF_ SG_  "NWM-WakeupAllowed" ENUM  "No","Yes";
+BA_DEF_ BO_  "NmMessage" ENUM  "no","yes";
+BA_DEF_ BO_  "GenMsgILSupport" ENUM  "No","Yes";
+BA_DEF_ BU_  "NmNode" ENUM  "no","yes";
+BA_DEF_ BU_  "NmStationAddress" INT 0 63;
+BA_DEF_  "NmBaseAddress" HEX 1024 1087;
+BA_DEF_ BO_  "GenMsgCycleTimeFast" INT 0 50000;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_ BO_  "GenMsgCycleTime" INT 0 50000;
+BA_DEF_ BO_  "GenMsgDelayTime" INT 0 1000;
+BA_DEF_ BO_  "GenMsgNrOfRepetition" INT 0 999999;
+BA_DEF_ BO_  "GenMsgSendType" ENUM  "Cyclic","NotUsed","NotUsed","NotUsed","NotUsed","NotUsed","NotUsed","IfActive","NoMsgSendType","NotUsed","vector_leerstring";
+BA_DEF_ SG_  "GenSigInactiveValue" INT 0 100000;
+BA_DEF_ SG_  "GenSigSendType" ENUM  "Cyclic","OnWrite","OnWriteWithRepetition","OnChange","OnChangeWithRepetition","IfActive","IfActiveWithRepetition","NoSigSendType","NotUsed","NotUsed","NotUsed","NotUsed","NotUsed";
+BA_DEF_ SG_  "GenSigStartValue" FLOAT 0 100000000000;
+BA_DEF_DEF_  "VFrameFormat" "ExtendedCAN_FD";
+BA_DEF_DEF_  "NodeLayerModules" "CANoeILNLVector.dll";
+BA_DEF_DEF_  "GenMsgStartDelayTime" 0;
+BA_DEF_DEF_  "NWM-WakeupAllowed" "";
+BA_DEF_DEF_  "NmMessage" "no";
+BA_DEF_DEF_  "GenMsgILSupport" "Yes";
+BA_DEF_DEF_  "NmNode" "no";
+BA_DEF_DEF_  "NmStationAddress" 0;
+BA_DEF_DEF_  "NmBaseAddress" 1024;
+BA_DEF_DEF_  "GenMsgCycleTimeFast" 0;
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "GenMsgCycleTime" 0;
+BA_DEF_DEF_  "GenMsgDelayTime" 0;
+BA_DEF_DEF_  "GenMsgNrOfRepetition" 0;
+BA_DEF_DEF_  "GenMsgSendType" "NoMsgSendType";
+BA_DEF_DEF_  "GenSigInactiveValue" 0;
+BA_DEF_DEF_  "GenSigSendType" "Cyclic";
+BA_DEF_DEF_  "GenSigStartValue" 0;
+BA_ "BusType" "CAN FD";
+BA_ "NmStationAddress" BU_ VCU 2;
+BA_ "NmStationAddress" BU_ DECU 1;
+BA_ "GenMsgSendType" BO_ 592 0;
+BA_ "GenMsgCycleTime" BO_ 592 5;
+BA_ "VFrameFormat" BO_ 592 14;
+BA_ "GenMsgSendType" BO_ 1178 0;
+BA_ "GenMsgCycleTime" BO_ 1178 100;
+BA_ "VFrameFormat" BO_ 1178 14;
+BA_ "GenMsgSendType" BO_ 293 0;
+BA_ "GenMsgCycleTime" BO_ 293 5;
+BA_ "VFrameFormat" BO_ 293 14;
+BA_ "GenMsgILSupport" BO_ 1680 0;
+BA_ "VFrameFormat" BO_ 1680 14;
+BA_ "VFrameFormat" BO_ 1683 14;
+BA_ "GenMsgILSupport" BO_ 2015 0;
+BA_ "VFrameFormat" BO_ 2015 14;
+BA_ "GenMsgSendType" BO_ 239 0;
+BA_ "GenMsgCycleTime" BO_ 239 10;
+BA_ "VFrameFormat" BO_ 239 14;
+BA_ "GenMsgILSupport" BO_ 1502 0;
+BA_ "VFrameFormat" BO_ 1502 14;
+BA_ "GenMsgILSupport" BO_ 1494 0;
+BA_ "VFrameFormat" BO_ 1494 14;
+BA_ "GenMsgCycleTime" BO_ 247 10;
+BA_ "GenMsgSendType" BO_ 247 0;
+BA_ "VFrameFormat" BO_ 247 14;
+BA_ "GenMsgCycleTime" BO_ 232 10;
+BA_ "GenMsgSendType" BO_ 232 0;
+BA_ "VFrameFormat" BO_ 232 14;
+BA_ "GenSigStartValue" SG_ 592 Actualouttorque 0;
+BA_ "GenSigStartValue" SG_ 293 Gear_statue 1;
+BA_ "GenSigSendType" SG_ 1680 CCPCroDDCM 7;
+BA_ "GenSigSendType" SG_ 2015 FunctionalReq_DDCM 7;
+BA_ "GenSigStartValue" SG_ 239 VID 3;
+BA_ "GenSigStartValue" SG_ 239 DDCMWedgePlatePos 3000;
+BA_ "GenSigStartValue" SG_ 239 DDCMOperationalState 8;
+BA_ "GenSigSendType" SG_ 1502 PhysicalResp_DDCM 1;
+BA_ "GenSigSendType" SG_ 1494 PhysicalReq_DDCM 1;
+BA_ "GenSigStartValue" SG_ 232 DDCMDiffOmega 4094;
+BA_ "GenSigStartValue" SG_ 232 DDCMStateRequest 4;
+VAL_ 592 Actualouttorque 0 "Initial Value" ;
+VAL_ 592 RearMotorspeed 0 "Initial Value" ;
+VAL_ 592 RearMotorspeedvalidflg 1 "Invaild" 0 "Vaild" ;
+VAL_ 1178 OTAmodeenterrequest 1 "TheVehicleEntersOTAMode" 0 "OTAEndNormalMode" ;
+VAL_ 293 Gear_statue 15 "Reserved" 14 "Reserved" 13 "Reserved" 12 "Reserved" 11 "Reserved" 10 "Reserved" 9 "Reserved" 8 "Reserved" 7 "Reserved" 6 "Reserved" 5 "Reserved" 4 "D" 3 "N" 2 "R" 1 "P" 0 "Reserved" ;
+VAL_ 239 VID 3 "Schaeffler" 2 "Reserved" 1 "Reserved" 0 "Reserved" ;
+VAL_ 239 Checksum 0 "Initial Value" ;
+VAL_ 239 Rolling_Counter 0 "Initial Value" ;
+VAL_ 239 DDCMSolenoidSupplyCurrent 597 "Unknown" 596 "PhysicalRange 25.4 A " 0 "Initial Value" ;
+VAL_ 239 DDCMWedgePlatePos 65535 "Invalid Value" 3000 "Initial Value" ;
+VAL_ 239 DDCMOperationalState 9 "IOST Runing" 8 "Standby" 7 "Shutdown Ready" 6 "Shutdown Running" 5 "NA" 4 "NA" 3 "Run" 2 "Init Ready (auto)" 1 "Init Running (auto)" 0 "Init Wait (auto)" ;
+VAL_ 239 DDCMSupplyVoltage 597 "Invalid Value" 596 "PhysicalRange 25.4V" 0 "Initial Value" ;
+VAL_ 247 DDCM_ErrorOTA_mod_enter 1 "Error" 0 " No Error" ;
+VAL_ 247 DDCM_ErrorMot_spd_tq 1 "Error" 0 " No Error" ;
+VAL_ 247 DDCM_ErrorRnk 1 "Error" 0 " No Error" ;
+VAL_ 247 DDCM_ErrorSolenoid_Uni_poweron 1 "Error" 0 "No Error" ;
+VAL_ 247 DDCM_ErrorSolenoidKeepCurrent_UC 1 "Error" 0 "No Error" ;
+VAL_ 247 Checksum 0 "Initial Value" ;
+VAL_ 247 Rolling_Counter 0 "Initial Value" ;
+VAL_ 247 DDCM_ErrorOverVoltage 1 "Error" 0 "No Error" ;
+VAL_ 247 DDCM_ErrorUnderVoltage 1 "Error" 0 "No Error" ;
+VAL_ 247 DDCM_ErrorPositionSensor 1 "Error" 0 "No Error" ;
+VAL_ 247 DDCMConnectState 14 "Reserved" 13 "Reserved" 12 "Reserved" 15 "Reserved" 11 "Reserved" 10 "Connected,PartiallyEngaged" 9 "Connecting,PartiallyEngaged" 8 "Unknown" 7 "Braking" 6 "MoveToBrake" 5 "DisconnectingFromBrake" 4 "Disconnecting" 3 "Connecting" 2 "Disconnected" 1 "Connected" 0 "Startup" ;
+VAL_ 247 DDCM_ErrorUnitentionalDisconnect 1 "Error" 0 "No Error" ;
+VAL_ 247 DDCM_ErrorUnintentionalConnect 1 "Error" 0 "No Error" ;
+VAL_ 247 DDCM_ErrorSolenoidKeepCurrent_OC 1 "Error" 0 "No Error" ;
+VAL_ 247 DDCM_ErrorSolenoidpoweron 1 "Error" 0 "No Error" ;
+VAL_ 247 DDCM_ErrorFailedConnect 1 "Error" 0 "No Error" ;
+VAL_ 247 DDCM_ErrorFailedDisconnect 1 "Error" 0 "No Error" ;
+VAL_ 232 DDCMDiffOmega 4095 "fault" 4094 "startup" ;
+VAL_ 232 Checksum 0 "Initial Value" ;
+VAL_ 232 Rolling_Counter 0 "Initial Value" ;
+VAL_ 232 DDCMStateRequest 5 "DCCM_IOST" 4 "DDCM_Standby" 3 "DDCM_InitWait" 2 "DDCM_Init" 1 "DDCM_Run" 0 "DDCM_Shutdown" ;
+VAL_ 232 DDCMConnectRequest 5 "NA" 4 "Disconnect" 3 "Connect3" 2 "Connect2" 1 "Connect1" 0 "NoRequest" ;
+SIG_GROUP_ 592 Mot_spd_tq 1 : RearMotorspeedvalidflg RearMotorspeed Actualouttorque;
+SIG_GROUP_ 1178 OTA_mod_enter_req 1 : Checksum OTAmodeenterrequest;
+SIG_GROUP_ 293 Rnk 1 : Gear_statue;
+SIG_GROUP_ 1680 CCPCroDDCM 1 : CCPCroDDCM;
+SIG_GROUP_ 1683 CCPDtoDDCM 1 : CCPDtoDDCM;
+SIG_GROUP_ 2015 FunctionalReq_DDCM 1 : FunctionalReq_DDCM;
+SIG_GROUP_ 239 DDCM_PR_AWD_1 1 : VID Checksum Rolling_Counter DDCMSolenoidSupplyCurrent DDCMWedgePlatePos DDCMOperationalState DDCMSupplyVoltage;
+SIG_GROUP_ 1502 PhysicalResp_DDCM 1 : PhysicalResp_DDCM;
+SIG_GROUP_ 1494 PhysicalReq_DDCM 1 : PhysicalReq_DDCM;
+SIG_GROUP_ 247 DDCM_PR_AWD_2 1 : DDCM_ErrorOTA_mod_enter DDCM_ErrorMot_spd_tq DDCM_ErrorRnk DDCM_ErrorFailedDisconnect DDCM_ErrorFailedConnect DDCM_ErrorSolenoidpoweron DDCM_ErrorSolenoidKeepCurrent_OC DDCM_ErrorUnintentionalConnect DDCM_ErrorUnitentionalDisconnect DDCMConnectState DDCM_ErrorPositionSensor DDCM_ErrorUnderVoltage DDCM_ErrorOverVoltage Rolling_Counter Checksum DDCM_ErrorSolenoidKeepCurrent_UC DDCM_ErrorSolenoid_Uni_poweron;
+SIG_GROUP_ 232 TCCM_PR_AWD_1 1 : DDCMConnectRequest DDCMStateRequest Rolling_Counter Checksum DDCMDiffOmega;
+
